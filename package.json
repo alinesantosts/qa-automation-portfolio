@@ -1,0 +1,23 @@
+{
+  "name": "qa-automation-portfolio",
+  "version": "1.0.0",
+  "description": "This repository showcases various QA automation techniques including:",
+  "homepage": "https://github.com/alinesantosts/qa-automation-portfolio#readme",
+  "bugs": {
+    "url": "https://github.com/alinesantosts/qa-automation-portfolio/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alinesantosts/qa-automation-portfolio.git"
+  },
+  "license": "ISC",
+  "author": "Aline Santos",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cypress": "^14.5.3"
+  }
+}
